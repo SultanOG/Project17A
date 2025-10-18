@@ -1,0 +1,6 @@
+2025-10-16 08:45:23,321 INFO User 1001 logged in successfully
+2025-10-16 08:46:01,102 ERROR Transaction 1234 failed due to timeout
+2025-10-16 08:47:45,512 WARNING Disk space running low on node-2
+2025-10-16 08:48:09,654 INFO Transaction 1235 completed successfully
+2025-10-16 08:50:12,301 ERROR Payment service unreachable
+
